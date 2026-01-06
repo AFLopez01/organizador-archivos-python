@@ -1,0 +1,6 @@
+build/
+dist/
+Downloads/
+*.exe
+.venv/
+*.spec
